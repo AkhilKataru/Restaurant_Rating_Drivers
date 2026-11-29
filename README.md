@@ -3,7 +3,11 @@
 An exploratory data analysis of 51,660 restaurants across 93 areas of Bangalore, identifying what actually drives higher ratings — useful for restaurant owners, the Zomato platform, and investors.
 
 ![eda-preview](eda_overview.png)
-![Rating Distribution](Rating Distribution.png)
+![Rating Distribution](Rating_Distribution.png)
+![Top 10 Locations by Number of Listings](Locations_by_Number_of_Listings.png)
+![Top 10 Cuisines](Top_10_Cuisines.png)
+![Restaurant Type Share (Top 10)](Restaurant_Type_Share.png)
+![rating_by_online_order](rating_by_online_order.png)
 
 ## Business Problem
 
@@ -47,14 +51,10 @@ Ran comparative analysis across multiple dimensions — price, popularity (vote 
 ```
 zomato-bangalore-restaurant-analysis/
 ├── README.md
-├── notebooks/
-│   └── zomato_bangalore_eda.ipynb
-├── reports/
-│   └── zomato_analysis_report.docx
-├── presentation/
-│   └── zomato_analysis_presentation.pptx
-├── data/
-│   └── README.md   (data source/download link — raw data not committed)
+├── zomato_bangalore_eda.ipynb
+├── zomato_analysis_report.docx
+├── zomato_analysis_presentation.pptx
+├── README.md   (data source/download link — raw data not committed)
 ├── requirements.txt
 └── eda_priview.zip
 ```
