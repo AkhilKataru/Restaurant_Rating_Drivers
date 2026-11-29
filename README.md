@@ -3,6 +3,7 @@
 An exploratory data analysis of 51,660 restaurants across 93 areas of Bangalore, identifying what actually drives higher ratings — useful for restaurant owners, the Zomato platform, and investors.
 
 ![eda-preview](eda_overview.png)
+![Rating Distribution](Rating Distribution.png)
 
 ## Business Problem
 
