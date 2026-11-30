@@ -1,12 +1,12 @@
 # Zomato Bangalore Restaurant Rating Drivers
 
-An exploratory data analysis of 51,660 restaurant listings across 93 localities of Bangalore, examining which factors are associated with higher Zomato ratings. Useful for restaurant owners, the Zomato platform, and investors.
+An exploratory data analysis of 51,660 restaurant listings across 93 Bangalore localities, examining which factors are associated with higher Zomato ratings. Useful for restaurant owners, the Zomato platform, and investors.
 
-![EDA overview](images/eda_overview.png)
+![EDA overview](eda_overview.png)
 
 ## Business Problem
 
-What factors (price, popularity, cuisine, location, table booking, online ordering) are associated with a restaurant getting better ratings on Zomato?
+Which factors (price, popularity, cuisine, location, table booking, online ordering) are associated with a restaurant getting better ratings on Zomato?
 
 ## Dataset
 
@@ -21,9 +21,9 @@ What factors (price, popularity, cuisine, location, table booking, online orderi
 
 ## Data Cleaning
 
-- Ratings were stored as strings like `"4.1/5"`, parsed into numeric values
-- Price fields contained comma separators (e.g. `"1,200"`), converted to numeric
-- Inconsistent categorical labels and missing values were standardized, and duplicates removed
+- Ratings were stored as strings like `"4.1/5"` and parsed into numeric values
+- Price fields contained comma separators (e.g., `"1,200"`) and were converted to numeric values
+- Inconsistent categorical labels and missing values were standardized, and duplicates were removed
 - Derived features: primary cuisine, cuisine count, review count, and restaurant format
 
 ## Approach
@@ -34,25 +34,25 @@ Ran univariate, bivariate, and correlation analysis across price, popularity (vo
 
 **Ratings cluster around 3.7** (mean and median 3.7; most listings fall between 3.3 and 4.2)
 
-![Rating distribution](images/Rating_Distribution.png)
+![Rating distribution](Rating_Distribution.png)
 
 - **Table booking goes with higher ratings:** restaurants that allow table booking average **4.14** vs. **3.62** for those that don't (only 12.5% offer it). This is a correlation, and table booking likely marks upscale formats.
 - **Online ordering barely matters:** **3.72** vs. **3.66**.
 
-![Rating by online order](images/rating_by_online_order.png)
+![Rating by online order](rating_by_online_order.png)
 
 - **Popularity and price show similar, moderate links to rating:** votes vs. rating r = 0.434; cost vs. rating r = 0.399. Votes and ratings likely reinforce each other, since well-loved restaurants accumulate votes over time.
 - **Supply is spread across 93 localities:** BTM is the largest with 5,114 listings (about 9.9% of the total).
 
-![Top locations by number of listings](images/Locations_by_Number_of_Listings.png)
+![Top locations by number of listings](Locations_by_Number_of_Listings.png)
 
-- **North Indian is the most common primary cuisine,** and average rating rises with the number of cuisines offered. Few restaurants offer many cuisines, so treat that pattern as indicative.
+- "North Indian is the most common primary cuisine", and the average rating rises with the number of cuisines offered. Few restaurants offer many cuisines, so treat that pattern as indicative.
 
-![Top 10 cuisines](images/Top_10_Cuisines.png)
+![Top 10 cuisines](Top_10_Cuisines.png)
 
 - **Quick bites dominate the format mix.**
 
-![Restaurant type share](images/Restaurant_Type_Share.png)
+![Restaurant type share](Restaurant_Type_Share.png)
 
 ## Recommendations
 
@@ -73,10 +73,9 @@ Restaurant_Rating_Drivers/
 ├── README.md
 ├── zomato_bangalore_eda.ipynb
 ├── requirements.txt
-├── docs/
-│   ├── zomato_analysis_report.docx
-│   └── Zomato_Analysis_Presentation.pptx
-└── images/
+├── zomato_analysis_report.docx
+│── Zomato_Analysis_Presentation.pptx
+└── images
 ```
 
 ## How to Run
