@@ -41,7 +41,7 @@ Ran univariate, bivariate, and correlation analysis across price, popularity (vo
 
 ![Rating by online order](rating_by_online_order.png)
 
-- **Popularity and price show similar, moderate links to rating:** votes vs. rating r = 0.434; cost vs. rating r = 0.399. Votes and ratings likely reinforce each other, since well-loved restaurants accumulate votes over time.
+- **Popularity and price show moderate links to rating: votes vs. rating r = 0.434; cost vs. rating r = 0.399. Votes and ratings likely reinforce each other, since well-loved restaurants accumulate votes over time. Table booking shows the largest gap among service features (see above), but a group gap and a correlation aren't directly comparable, so no single "strongest" driver is claimed.
 - **Supply is spread across 93 localities:** BTM is the largest with 5,114 listings (about 9.9% of the total).
 
 ![Top locations by number of listings](Locations_by_Number_of_Listings.png)
