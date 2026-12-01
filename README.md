@@ -74,7 +74,7 @@ Restaurant_Rating_Drivers/
 ├── zomato_bangalore_eda.ipynb
 ├── requirements.txt
 ├── zomato_analysis_report.docx
-│── Zomato_Analysis_Presentation.pptx
+├── Zomato_Analysis_Presentation.pptx
 └── images
 ```
 
